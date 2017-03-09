@@ -9,13 +9,18 @@ root directory:/
 home directory:~
 
 ### CLI Commands
-+ **command** is the CLI command which does a specific task
-+ **flags** are options we give to the **command** to trigger certain behaviors, preceded by a **-**
-+ **arguments** can be what the **command** is going to modify, or other options for the **command**
++ >command
+   is the CLI command which does a specific task
++ >flags
+   are options we give to the **command** to trigger certain behaviors, preceded by a **-**
++ >arguments
+   can be what the **command** is going to modify, or other options for the **command**
 
-+ **pwd** display the path to current  working directory
++ >pwd
+   display the path to current  working directory
 
-+ **clear** clear all the commands in your current CLI
++ >clear
+   clear all the commands in your current CLI
 
 + **ls** lists files and folders in the current directory
 + **ls -a** lists hidden and unhidden files and folders
