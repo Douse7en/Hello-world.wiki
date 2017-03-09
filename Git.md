@@ -5,6 +5,7 @@
 ### directories
 ？？
 root directory:/
+
 home directory:~
 
 ### CLI Commands
